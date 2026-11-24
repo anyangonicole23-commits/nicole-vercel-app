@@ -1,12 +1,13 @@
 import { useState, type ComponentType } from "react";
 import { Link } from "@tanstack/react-router";
-import { ArrowUpRight, Mail, CalendarDays, Users, Plane, KanbanSquare, ClipboardList, Workflow, LineChart, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, Mail, CalendarDays, Users, Plane, KanbanSquare, ClipboardList, Workflow, LineChart, Calculator, type LucideIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { cn } from "@/lib/utils";
 import { SectionHeading } from "./SectionHeading";
 import { Reveal } from "./Reveal";
 import { InboxDemo, CalendarDemo, MeetingDemo, TravelDemo, TasksDemo, SopDemo, AutomationDemo, ResearchDemo } from "./demos/Demos";
+import { BookkeepingDemo } from "./demos/BookkeepingDemo";
 
 type Demo = { id: string; n: string; title: string; icon: LucideIcon; summary: string; skills: string[]; Comp: ComponentType };
 
@@ -19,11 +20,12 @@ export const DEMOS: Demo[] = [
   { id: "sop", n: "06", title: "SOP Documentation", icon: ClipboardList, summary: "A formatted Standard Operating Procedure for executive inbox management, with checks and an interactive final checklist.", skills: ["Process design", "Documentation"], Comp: SopDemo },
   { id: "automation", n: "07", title: "AI & Workflow Automation", icon: Workflow, summary: "A request-intake workflow using Google Workspace, Make.com, ChatGPT, Notion and Trello/Asana that creates tasks and sends reminders.", skills: ["Automation", "AI tools", "Integrations"], Comp: AutomationDemo },
   { id: "research", n: "08", title: "Business Research & Reporting", icon: LineChart, summary: "A research report dashboard: objective, key findings, competitor comparison, insights, recommendations and executive summary.", skills: ["Research", "Analysis", "Executive summaries"], Comp: ResearchDemo },
+  { id: "bookkeeping", n: "09", title: "Bookkeeping & Business Organization", icon: Calculator, summary: "Five fictional sample views: an income and expense tracker, categorization sheet, invoice tracker, financial summary and monthly bookkeeping workflow.", skills: ["Sample records", "Spreadsheets", "Reconciliation support"], Comp: BookkeepingDemo },
 ];
 
 export function DemoSection({ headingAs = "h2", first = false, limit }: { headingAs?: "h1" | "h2"; first?: boolean; limit?: number }) {
   const [active, setActive] = useState<Demo | null>(null);
-  const list = limit ? DEMOS.slice(0, limit) : DEMOS;
+  const list = limit ? [...DEMOS.slice(0, limit - 1), DEMOS[DEMOS.length - 1]].filter((demo): demo is Demo => Boolean(demo)) : DEMOS;
   return (
     <section className={cn("relative py-24 sm:py-32", first && "pt-36 sm:pt-44")} aria-label="My work and practical demonstrations">
       <div className="mx-auto max-w-7xl px-6">
@@ -31,7 +33,7 @@ export function DemoSection({ headingAs = "h2", first = false, limit }: { headin
           as={headingAs}
           eyebrow="Portfolio"
           title={<>My Work & <em className="text-gradient-royal">Practical Demonstrations</em></>}
-          intro="Interactive examples of how I support a CEO day to day. All names, emails and bookings are fictional sample data created to demonstrate my process — not real client work."
+          intro="Interactive examples of how I support organized business operations. All names, figures, emails and bookings are fictional sample data created to demonstrate my process — not real client work."
         />
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {list.map((d, i) => {
@@ -56,7 +58,7 @@ export function DemoSection({ headingAs = "h2", first = false, limit }: { headin
         </div>
         {limit && (
           <div className="mt-14 text-center">
-            <Button asChild variant="hero" size="xl"><Link to="/portfolio">See all 8 demonstrations <ArrowUpRight /></Link></Button>
+            <Button asChild variant="hero" size="xl"><Link to="/portfolio">See all {DEMOS.length} demonstrations <ArrowUpRight /></Link></Button>
           </div>
         )}
       </div>
@@ -65,7 +67,7 @@ export function DemoSection({ headingAs = "h2", first = false, limit }: { headin
         <DialogContent className="max-h-[92vh] w-[calc(100vw-1.5rem)] max-w-5xl overflow-y-auto rounded-3xl border-gold/30 p-5 sm:p-8">
           {active && (
             <>
-              <p className="eyebrow text-gold-deep">Project {active.n} · Demonstration</p>
+              <p className="eyebrow text-gold-deep">Project {active.n} · Fictional demonstration</p>
               <DialogTitle className="font-display text-3xl font-medium sm:text-4xl">{active.title}</DialogTitle>
               <DialogDescription className="text-sm text-muted-foreground">{active.summary}</DialogDescription>
               <div className="mt-4"><active.Comp /></div>

@@ -27,6 +27,10 @@ describe("contact form rules", () => {
     const parsed = contactSchema.parse(valid);
     expect(buildMailtoUrl("a@b.com", parsed)).toContain(encodeURIComponent("Consultation request — AI Tools & Workflow Automation"));
   });
+  it("accepts a Bookkeeping Support enquiry and keeps it in the email subject", () => {
+    const parsed = contactSchema.parse({ ...valid, service: "Bookkeeping Support", details: "I need help organizing my monthly business records." });
+    expect(buildMailtoUrl("a@b.com", parsed)).toContain(encodeURIComponent("Consultation request — Bookkeeping Support"));
+  });
 });
 
 describe("Nicole's real contact details", () => {

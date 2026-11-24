@@ -11,10 +11,10 @@ import { CtaBand } from "@/components/site/CtaBand";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Nicole Creative Studio — Executive Support, AI Automation & Design" },
-      { name: "description", content: "Your Vision. My Expertise. Smarter Workflows. Executive virtual assistance, AI-powered support, automation, design, social media and websites." },
-      { property: "og:title", content: "Nicole Creative Studio — Smarter Workflows" },
-      { property: "og:description", content: "Executive support, AI-powered automation and creative digital solutions for entrepreneurs, executives and growing businesses." },
+      { title: "Nicole Creative Studio — Executive Support, Bookkeeping & AI" },
+      { name: "description", content: "Helping Businesses Run Smarter, Stay Organized & Grow. Executive support, AI-powered automation, bookkeeping support and creative digital solutions." },
+      { property: "og:title", content: "Nicole Creative Studio — Smarter, Organized Business Support" },
+      { property: "og:description", content: "Executive support, AI-powered automation, bookkeeping support and creative digital solutions for entrepreneurs, executives and growing businesses." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

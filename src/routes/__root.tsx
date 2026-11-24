@@ -84,8 +84,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Nicole Creative Studio — Executive Support, AI Automation & Design" },
-      { name: "description", content: "Executive virtual assistance, AI-powered support, workflow automation and creative digital services by Nicole Creative Studio." },
+      { title: "Nicole Creative Studio — Executive Support, Bookkeeping, AI & Design" },
+      { name: "description", content: "Executive support, AI-powered automation, bookkeeping support and creative digital solutions by Nicole Creative Studio." },
       { name: "author", content: "Nicole Creative Studio" },
       { name: "theme-color", content: "#3b1a6e" },
       { property: "og:site_name", content: "Nicole Creative Studio" },

@@ -4,6 +4,13 @@
 - [x] Real contact details in place (email, WhatsApp, LinkedIn, Instagram)
 - [x] About photo removed for good; all surrounding content retained and introduction shown first on phones
 
+## Bookkeeping and business support expansion
+- [ ] Add four service divisions and a dedicated Bookkeeping Support section
+- [ ] Update homepage, About, contact options, SEO copy and footer
+- [ ] Add honest bookkeeping skills and QuickBooks learning status
+- [ ] Add fictional interactive bookkeeping demonstrations and portfolio category
+- [ ] Test enquiries, responsive interactions and all updated pages
+
 ## Later
 - [ ] Replace sample portfolio projects with Nicole's real work
 - [x] About section: photo-free brand panel (arch, gold monogram, glass chips)

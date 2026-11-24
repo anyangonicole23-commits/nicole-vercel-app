@@ -11,6 +11,12 @@ export const SERVICE_OPTIONS = [
   "SOP Creation & Documentation",
   "CRM & Client Relationship Management",
   "AI Tools & Workflow Automation",
+  "Bookkeeping Support",
+  "Graphic Design",
+  "Social Media Management",
+  "Website Design",
+  "Digital Content Creation",
+  "Branding & Visual Identity",
   "Ongoing Executive Virtual Assistance",
   "Not sure yet — let's talk",
 ] as const;

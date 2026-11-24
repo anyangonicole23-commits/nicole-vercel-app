@@ -5,10 +5,10 @@ import { CtaBand } from "@/components/site/CtaBand";
 export const Route = createFileRoute("/services")({
   head: () => ({
     meta: [
-      { title: "Services — Nicole Creative Studio" },
-      { name: "description", content: "Executive virtual assistance, AI-powered executive support, workflow automation, graphic design, social media management and website design." },
-      { property: "og:title", content: "Services — Nicole Creative Studio" },
-      { property: "og:description", content: "Executive virtual assistance, AI-powered executive support, workflow automation, graphic design, social media management and website design." },
+      { title: "Executive, AI, Bookkeeping & Creative Services — Nicole Creative Studio" },
+      { name: "description", content: "Explore four professional divisions: Executive & Administrative Support, AI & Workflow Automation, Bookkeeping Support, and Creative & Digital Services." },
+      { property: "og:title", content: "Four Divisions of Business Support — Nicole Creative Studio" },
+      { property: "og:description", content: "Executive assistance, workflow automation, organized bookkeeping support, design, content, websites and branding for growing businesses." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

@@ -9,39 +9,31 @@ export function Hero() {
 
       <div className="relative mx-auto grid w-full max-w-7xl items-center gap-16 px-6 lg:grid-cols-[1.15fr_1fr]">
         <div>
-          <p className="eyebrow inline-flex items-center gap-2 rounded-full glass px-4 py-2 text-primary shadow-soft animate-in fade-in slide-in-from-bottom-2 duration-700">
-            <Sparkles className="size-3.5 text-gold-deep" aria-hidden />
-            Executive Support · AI · Creative
+          <p className="eyebrow inline-flex items-center gap-2 rounded-full glass px-3 py-2 text-[0.58rem] tracking-[0.18em] text-primary shadow-soft animate-in fade-in slide-in-from-bottom-2 duration-700 sm:px-4 sm:text-xs">
+            <Sparkles className="size-3.5 shrink-0 text-gold-deep" aria-hidden />
+            Executive · AI · Bookkeeping · Creative
           </p>
 
-          <h1 className="mt-8 text-[2.9rem] leading-[1.02] text-foreground sm:text-7xl lg:text-[5.4rem] animate-in fade-in slide-in-from-bottom-4 duration-1000">
-            Your Vision.
+          <h1 className="mt-8 text-[2.75rem] leading-[1.02] text-foreground sm:text-7xl lg:text-[4.8rem] animate-in fade-in slide-in-from-bottom-4 duration-1000">
+            Helping Businesses Run <em className="text-gradient-gold animate-shimmer">Smarter,</em>
             <br />
-            My Expertise.
-            <br />
-            <em className="text-gradient-gold animate-shimmer">Smarter Workflows.</em>
+            Stay Organized & Grow.
           </h1>
 
           <p className="mt-8 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg animate-in fade-in slide-in-from-bottom-4 duration-1000 [animation-delay:150ms] [animation-fill-mode:both]">
-            I help entrepreneurs, executives, and growing businesses stay organized, streamline
-            operations, and elevate their digital presence through executive support, AI-powered
-            automation, and creative digital solutions.
+            Executive support, AI-powered automation, bookkeeping support, and creative digital solutions designed to simplify business operations and support growth.
           </p>
 
           <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center animate-in fade-in slide-in-from-bottom-4 duration-1000 [animation-delay:300ms] [animation-fill-mode:both]">
             <Button asChild variant="hero" size="xl">
-              <Link to="/contact">
-                Work With Me <ArrowRight />
-              </Link>
+              <Link to="/contact">Work With Me <ArrowRight /></Link>
             </Button>
-            <Button asChild variant="elegant" size="xl">
-              <Link to="/services">Explore My Services</Link>
-            </Button>
+            <Button asChild variant="elegant" size="xl"><Link to="/services">Explore My Services</Link></Button>
           </div>
 
           <dl className="mt-14 grid max-w-lg grid-cols-3 gap-6 border-t border-primary/10 pt-8">
             {[
-              ["6", "Service pillars"],
+              ["4", "Service divisions"],
               ["AI", "Enhanced workflows"],
               ["Remote", "Worldwide support"],
             ].map(([value, label]) => (

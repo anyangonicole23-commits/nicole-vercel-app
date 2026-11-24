@@ -5,14 +5,14 @@ import { Button } from "@/components/ui/button";
 import { Reveal } from "./Reveal";
 
 const HIGHLIGHTS = [
-  "Strong communication skills",
+  "Clear, professional communication",
   "Organization and time management",
   "Confidentiality and professionalism",
-  "Problem-solving",
-  "Attention to detail",
+  "Adaptable problem-solving",
+  "Careful attention to detail",
   "Prioritizing competing responsibilities",
   "Quick to learn new systems and technologies",
-  "AI-assisted administrative productivity",
+  "AI-assisted business productivity",
 ]
 
 export function AboutSection({ headingAs = "h2", showLink = true , first = false }: { headingAs?: "h1" | "h2"; first?: boolean; showLink?: boolean }) {
@@ -37,17 +37,19 @@ export function AboutSection({ headingAs = "h2", showLink = true , first = false
 
           <Reveal delay={100} className="mt-8 space-y-5 text-base leading-relaxed text-muted-foreground sm:text-lg">
             <p>
-              I'm Nicole — a proactive, dependable and detail-oriented Executive Virtual Assistant
-              supporting CEOs, founders, consultants and business leaders who need a reliable right hand.
+              I'm Nicole — an Executive Virtual Assistant and Digital Business Support Professional
+              helping entrepreneurs, executives, startups and small businesses run with greater clarity.
             </p>
             <p>
-              I keep calendars calm, inboxes under control and meetings well prepared, so you can focus
-              on decisions only you can make. I communicate clearly, handle sensitive information with
-              complete discretion, and stay one step ahead of competing priorities.
+              My growing combination of executive assistance, AI productivity tools, automation,
+              bookkeeping support and creative digital skills helps keep your administration, records,
+              workflows and digital presence organized. I communicate clearly and handle business
+              information with care and discretion.
             </p>
             <p>
-              I use modern AI tools to work faster and smarter, and I'm always learning new systems so
-              your operations benefit from what works best.
+              My approach is organized, proactive, detail-oriented and adaptable. I focus on practical
+              improvements, honest communication and continuous learning — so your business operations
+              become simpler, more consistent and better prepared for growth.
             </p>
           </Reveal>
 
@@ -92,7 +94,7 @@ function AboutVisual() {
         <div className="absolute inset-x-0 top-0 h-1/3 bg-[radial-gradient(ellipse_at_top,oklch(1_0_0/0.16),transparent_70%)]" />
 
         <div className="absolute inset-x-0 top-[15%] flex justify-center px-10">
-          <p className="eyebrow text-center text-[0.58rem] text-gold sm:text-[0.68rem]">Executive Virtual Assistant</p>
+          <p className="eyebrow text-center text-[0.55rem] text-gold sm:text-[0.64rem]">Executive & Digital Business Support</p>
         </div>
 
         <div className="absolute inset-0 grid place-items-center -translate-y-4">

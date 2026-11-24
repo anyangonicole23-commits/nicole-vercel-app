@@ -20,7 +20,7 @@ export function CtaBand() {
             Let's Make Your Business <em className="text-gradient-gold">Work Smarter.</em>
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-primary-foreground/80">
-            Tell me where you're stretched thin. I'll show you how to get organized, automate the busywork and look exceptional online.
+            Tell me where you're stretched thin. I'll help you organize operations, streamline busywork, maintain clearer records and strengthen your digital presence.
           </p>
           <div className="mt-10 flex flex-col justify-center gap-3 sm:flex-row">
             <Button asChild variant="gold" size="xl">

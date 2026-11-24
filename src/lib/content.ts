@@ -1,4 +1,4 @@
-import { CalendarDays, Mail, Users, Plane, FolderOpen, LineChart, KanbanSquare, ClipboardList, Contact, Sparkles, type LucideIcon } from "lucide-react";
+import { CalendarDays, Mail, Users, Plane, FolderOpen, LineChart, KanbanSquare, ClipboardList, Contact, Sparkles, BriefcaseBusiness, Calculator, Palette, Megaphone, Globe2, PenTool, Fingerprint, type LucideIcon } from "lucide-react";
 
 import brandImg from "@/assets/portfolio-brand.jpg";
 import socialImg from "@/assets/portfolio-social.jpg";
@@ -30,8 +30,49 @@ export const SERVICES: Service[] = [
   { slug: "ai", number: "10", title: "AI Tools & Workflow Automation", summary: "Practical AI and automations that cut manual admin and speed up preparation.", icon: Sparkles, items: ["AI-assisted drafting and summaries", "Request intake workflows", "Automated reminders", "Tool integrations"] },
 ];
 
+export const CREATIVE_SERVICES: Service[] = [
+  { slug: "graphic-design", number: "01", title: "Graphic Design", summary: "Polished visual assets that make your business feel credible, consistent and memorable.", icon: Palette, items: ["Marketing graphics", "Presentations and documents", "Social and print adaptations"] },
+  { slug: "social-media", number: "02", title: "Social Media Management", summary: "Organized content planning and publishing support for a consistent digital presence.", icon: Megaphone, items: ["Content calendars", "Caption drafting", "Scheduling and organization"] },
+  { slug: "website-design", number: "03", title: "Website Design", summary: "Elegant, responsive websites that guide visitors clearly towards an enquiry.", icon: Globe2, items: ["Landing pages", "Responsive layouts", "Content organization"] },
+  { slug: "digital-content", number: "04", title: "Digital Content Creation", summary: "Clear, on-brand content shaped for your audience and business goals.", icon: PenTool, items: ["Campaign content", "Digital newsletters", "Content repurposing"] },
+  { slug: "branding", number: "05", title: "Branding & Visual Identity", summary: "A cohesive visual language that helps every touchpoint feel unmistakably yours.", icon: Fingerprint, items: ["Colour and type direction", "Visual identity guides", "Brand asset organization"] },
+];
+
+export const SERVICE_DIVISIONS = [
+  { id: "executive-support", number: "01", title: "Executive & Administrative Support", summary: "Reliable day-to-day support that keeps priorities, people and processes moving.", icon: BriefcaseBusiness, highlights: ["Calendar, inbox and meetings", "Projects, research and SOPs", "Travel, documents and CRM"] },
+  { id: "ai-automation", number: "02", title: "AI & Workflow Automation", summary: "Thoughtful AI assistance and connected workflows that reduce repetitive work.", icon: Sparkles, highlights: ["AI-assisted preparation", "Request intake workflows", "Reminders and reporting"] },
+  { id: "bookkeeping", number: "03", title: "Bookkeeping Support", summary: "Organized financial records, clear transaction tracking and useful basic summaries.", icon: Calculator, highlights: ["Income and expense tracking", "Invoices and reconciliation support", "Spreadsheet-based records"] },
+  { id: "creative-digital", number: "04", title: "Creative & Digital Services", summary: "A stronger digital presence through cohesive design, content and branding.", icon: Palette, highlights: ["Graphic and website design", "Social media and content", "Branding and visual identity"] },
+] as const;
+
+export const BOOKKEEPING_TASKS = [
+  "Recording and categorizing financial transactions",
+  "Income and expense tracking",
+  "Maintaining organized financial records",
+  "Invoice tracking",
+  "Accounts receivable tracking",
+  "Accounts payable organization",
+  "Bank and transaction reconciliation support",
+  "Preparing basic financial summaries",
+  "Spreadsheet-based financial tracking",
+  "Bookkeeping documentation and reporting support",
+] as const;
+
+export const BOOKKEEPING_PRACTICAL = [
+  { name: "Spreadsheet management", detail: "Hands-on with Google Sheets and Microsoft Excel for organized trackers, tables and documentation." },
+] as const;
+
+export const BOOKKEEPING_DEVELOPING = [
+  { name: "QuickBooks", detail: "Currently learning through guided practice and sample bookkeeping workflows." },
+  { name: "Financial record organization", detail: "Developing through structured sample records and filing systems." },
+  { name: "Transaction categorization", detail: "Practising consistent categories using fictional transactions." },
+  { name: "Income and expense tracking", detail: "Building practical sample trackers and reconciliation routines." },
+  { name: "Basic financial reporting", detail: "Learning to turn organized records into clear, simple summaries." },
+] as const;
+
 export const PORTFOLIO_CATEGORIES = [
   "All",
+  "Bookkeeping & Business Organization",
   "Graphic Design",
   "Social Media",
   "Websites",
@@ -45,13 +86,23 @@ export type Project = {
   id: string;
   title: string;
   category: PortfolioCategory;
-  image: string;
+  image?: string;
+  visual?: "bookkeeping";
   summary: string;
   deliverables: string[];
   outcome: string;
 };
 
 export const PROJECTS: Project[] = [
+  {
+    id: "bookkeeping-organization-samples",
+    title: "Small Business Bookkeeping Samples",
+    category: "Bookkeeping & Business Organization",
+    visual: "bookkeeping",
+    summary: "A fictional small-business recordkeeping toolkit demonstrating organized financial administration with sample US-dollar figures — never private client information.",
+    deliverables: ["Income and expense tracker", "Transaction categorization sheet", "Invoice tracking spreadsheet", "Financial summary dashboard", "Bookkeeping workflow demonstration"],
+    outcome: "A practical demonstration of clear, consistent and approachable financial record organization.",
+  },
   {
     id: "boutique-identity",
     title: "Boutique Brand Identity",

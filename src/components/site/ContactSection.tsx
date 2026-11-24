@@ -69,7 +69,7 @@ export function ContactSection({ headingAs = "h2", first = false }: { headingAs?
               Let's Make Your Business <em className="text-gradient-royal">Work Smarter.</em>
             </>
           }
-          intro="Share a little about your business and what you need. I'll reply with next steps and a time for your consultation."
+          intro="Tell me what you need across executive support, automation, bookkeeping or creative digital services. I'll reply with next steps and a time for your consultation."
         />
 
         <div className="mt-16 grid gap-8 lg:grid-cols-[1.4fr_1fr]">

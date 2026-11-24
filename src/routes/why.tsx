@@ -6,9 +6,9 @@ export const Route = createFileRoute("/why")({
   head: () => ({
     meta: [
       { title: "Why Work With Me — Nicole Creative Studio" },
-      { name: "description", content: "More than assistance — a smarter way to work. Proactive, AI-enhanced, organized and reliable executive and creative support." },
+      { name: "description", content: "A smarter way to work: proactive, organized and reliable executive, bookkeeping, AI-enhanced and creative business support." },
       { property: "og:title", content: "Why Work With Me — Nicole Creative Studio" },
-      { property: "og:description", content: "More than assistance — a smarter way to work. Proactive, AI-enhanced, organized and reliable executive and creative support." },
+      { property: "og:description", content: "An organized, detail-oriented and adaptable approach to business operations, executive support, bookkeeping and digital services." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],

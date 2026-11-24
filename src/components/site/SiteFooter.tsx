@@ -23,8 +23,8 @@ export function SiteFooter() {
               {SITE.tagline}
             </p>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-plum-muted">
-              Executive support, AI-powered automation and creative digital solutions for ambitious
-              entrepreneurs, executives and growing businesses worldwide.
+              Executive support, AI-powered automation, bookkeeping support and creative digital
+              solutions for entrepreneurs, executives and growing businesses worldwide.
             </p>
           </div>
 

@@ -3,12 +3,13 @@ import { SectionHeading } from "./SectionHeading";
 import { Reveal } from "./Reveal";
 
 const PRACTICAL = [
-  { name: "Google Workspace", use: "Gmail, Calendar, Docs, Sheets, Drive" },
-  { name: "Microsoft Office", use: "Word, Excel, PowerPoint, Outlook" },
+  { name: "Google Workspace", use: "Gmail, Calendar, Docs, Sheets and Drive, including spreadsheet management" },
+  { name: "Microsoft Office", use: "Word, Excel, PowerPoint and Outlook, including spreadsheet management" },
   { name: "Canva", use: "Presentations, graphics and documents" },
   { name: "ChatGPT", use: "Drafting, summaries and research support" },
 ];
 const LEARNING = [
+  { name: "QuickBooks", use: "Bookkeeping workflows through guided learning and fictional practice records" },
   { name: "Notion", use: "Workspaces, databases and SOP libraries" },
   { name: "Trello", use: "Kanban task boards" },
   { name: "Asana", use: "Project and team task tracking" },

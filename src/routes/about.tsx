@@ -7,9 +7,9 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About Nicole — Nicole Creative Studio" },
-      { name: "description", content: "Meet Nicole, a proactive Executive Virtual Assistant and creative digital professional combining admin excellence, AI tools, automation and design." },
+      { name: "description", content: "Meet Nicole, an Executive Virtual Assistant and Digital Business Support Professional combining executive assistance, AI productivity, bookkeeping support and creative skills." },
       { property: "og:title", content: "About Nicole — Nicole Creative Studio" },
-      { property: "og:description", content: "Meet Nicole, a proactive Executive Virtual Assistant and creative digital professional combining admin excellence, AI tools, automation and design." },
+      { property: "og:description", content: "An organized, proactive and adaptable approach to executive assistance, business operations, bookkeeping support and digital services." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
