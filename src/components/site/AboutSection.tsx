@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarCheck, Check, Inbox } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "./Reveal";
+import portrait from "@/assets/nicole-about.jpg.asset.json";
 
 const HIGHLIGHTS = [
   "Clear, professional communication",
@@ -84,31 +85,20 @@ export function AboutSection({ headingAs = "h2", showLink = true , first = false
 /** Photo-free brand panel: an arched royal-purple panel with a gold monogram and floating status chips. */
 function AboutVisual() {
   return (
-    <div className="relative mx-auto w-full max-w-[26rem]" aria-hidden>
+    <div className="relative mx-auto w-full max-w-[26rem]">
       <div className="absolute -inset-6 -z-10 rounded-full bg-lavender/70 blur-3xl" />
 
       <div className="relative aspect-[4/5] w-full overflow-hidden rounded-t-full rounded-b-[2.5rem] bg-gradient-royal shadow-elegant">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_28%_16%,var(--primary-glow),transparent_62%)] opacity-80" />
-        <div className="absolute inset-0 bg-dots-gold opacity-40" />
-        <div className="absolute inset-3 rounded-t-full rounded-b-[2.1rem] border border-gold/40 sm:inset-5" />
-        <div className="absolute inset-x-0 top-0 h-1/3 bg-[radial-gradient(ellipse_at_top,oklch(1_0_0/0.16),transparent_70%)]" />
-
-        <div className="absolute inset-x-0 top-[15%] flex justify-center px-10">
-          <p className="eyebrow text-center text-[0.55rem] text-gold sm:text-[0.64rem]">Executive & Digital Business Support</p>
-        </div>
-
-        <div className="absolute inset-0 grid place-items-center -translate-y-4">
-          <span className="font-display text-[6.5rem] italic leading-none text-gradient-gold animate-shimmer sm:text-[8.5rem]">
-            N
-          </span>
-        </div>
-
-        <div className="absolute inset-x-0 top-[68%] px-10 text-center">
-          <span aria-hidden className="mx-auto block h-px w-14 bg-gradient-gold" />
-          <p className="eyebrow mt-3 text-[0.58rem] text-gold/85 sm:text-[0.66rem]">
-            Nairobi · Remote worldwide
-          </p>
-        </div>
+        <img
+          src={portrait.url}
+          alt="Nicole, Executive Virtual Assistant, smiling outdoors"
+          width={1080}
+          height={1920}
+          loading="lazy"
+          className="absolute inset-0 size-full object-cover object-[center_30%]"
+        />
+        <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-plum/70 to-transparent" />
+        <div className="absolute inset-3 rounded-t-full rounded-b-[2.1rem] border border-gold/50 sm:inset-5" />
       </div>
 
       <div className="absolute -left-4 top-[24%] w-40 rounded-2xl glass p-3.5 shadow-elegant animate-float sm:-left-6">
