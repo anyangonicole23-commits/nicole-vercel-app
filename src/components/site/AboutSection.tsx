@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, CalendarCheck, Check, Inbox } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "./Reveal";
-import portrait from "@/assets/nicole-about.jpg.asset.json";
+import portrait from "@/assets/nicole-about.jpg";
 
 const HIGHLIGHTS = [
   "Clear, professional communication",
@@ -92,7 +92,7 @@ function AboutVisual() {
       <div className="relative rounded-t-full rounded-b-[2.6rem] bg-background p-[5px]">
       <div className="relative aspect-[4/5] w-full overflow-hidden rounded-t-full rounded-b-[2.5rem] bg-gradient-royal">
         <img
-          src={portrait.url}
+          src={portrait}
           alt="Nicole, Executive Virtual Assistant, smiling outdoors"
           width={1080}
           height={1920}
