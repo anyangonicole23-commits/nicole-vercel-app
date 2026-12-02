@@ -14,6 +14,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as AutomationRouteImport } from './routes/automation'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as PortfolioRouteImport } from './routes/portfolio'
+import { Route as PracticalPortfolioRouteImport } from './routes/practical-portfolio'
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as WhyRouteImport } from './routes/why'
 import { Route as AdminEnquiriesRouteImport } from './routes/admin/enquiries'
@@ -43,6 +44,11 @@ const PortfolioRoute = PortfolioRouteImport.update({
   path: '/portfolio',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PracticalPortfolioRoute = PracticalPortfolioRouteImport.update({
+  id: '/practical-portfolio',
+  path: '/practical-portfolio',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServicesRoute = ServicesRouteImport.update({
   id: '/services',
   path: '/services',
@@ -65,6 +71,7 @@ export interface FileRoutesByFullPath {
   '/automation': typeof AutomationRoute
   '/contact': typeof ContactRoute
   '/portfolio': typeof PortfolioRoute
+  '/practical-portfolio': typeof PracticalPortfolioRoute
   '/services': typeof ServicesRoute
   '/why': typeof WhyRoute
   '/admin/enquiries': typeof AdminEnquiriesRoute
@@ -75,6 +82,7 @@ export interface FileRoutesByTo {
   '/automation': typeof AutomationRoute
   '/contact': typeof ContactRoute
   '/portfolio': typeof PortfolioRoute
+  '/practical-portfolio': typeof PracticalPortfolioRoute
   '/services': typeof ServicesRoute
   '/why': typeof WhyRoute
   '/admin/enquiries': typeof AdminEnquiriesRoute
@@ -86,6 +94,7 @@ export interface FileRoutesById {
   '/automation': typeof AutomationRoute
   '/contact': typeof ContactRoute
   '/portfolio': typeof PortfolioRoute
+  '/practical-portfolio': typeof PracticalPortfolioRoute
   '/services': typeof ServicesRoute
   '/why': typeof WhyRoute
   '/admin/enquiries': typeof AdminEnquiriesRoute
@@ -98,6 +107,7 @@ export interface FileRouteTypes {
     | '/automation'
     | '/contact'
     | '/portfolio'
+    | '/practical-portfolio'
     | '/services'
     | '/why'
     | '/admin/enquiries'
@@ -108,6 +118,7 @@ export interface FileRouteTypes {
     | '/automation'
     | '/contact'
     | '/portfolio'
+    | '/practical-portfolio'
     | '/services'
     | '/why'
     | '/admin/enquiries'
@@ -118,6 +129,7 @@ export interface FileRouteTypes {
     | '/automation'
     | '/contact'
     | '/portfolio'
+    | '/practical-portfolio'
     | '/services'
     | '/why'
     | '/admin/enquiries'
@@ -129,6 +141,7 @@ export interface RootRouteChildren {
   AutomationRoute: typeof AutomationRoute
   ContactRoute: typeof ContactRoute
   PortfolioRoute: typeof PortfolioRoute
+  PracticalPortfolioRoute: typeof PracticalPortfolioRoute
   ServicesRoute: typeof ServicesRoute
   WhyRoute: typeof WhyRoute
   AdminEnquiriesRoute: typeof AdminEnquiriesRoute
@@ -171,6 +184,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PortfolioRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/practical-portfolio': {
+      id: '/practical-portfolio'
+      path: '/practical-portfolio'
+      fullPath: '/practical-portfolio'
+      preLoaderRoute: typeof PracticalPortfolioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services': {
       id: '/services'
       path: '/services'
@@ -201,6 +221,7 @@ const rootRouteChildren: RootRouteChildren = {
   AutomationRoute: AutomationRoute,
   ContactRoute: ContactRoute,
   PortfolioRoute: PortfolioRoute,
+  PracticalPortfolioRoute: PracticalPortfolioRoute,
   ServicesRoute: ServicesRoute,
   WhyRoute: WhyRoute,
   AdminEnquiriesRoute: AdminEnquiriesRoute,
