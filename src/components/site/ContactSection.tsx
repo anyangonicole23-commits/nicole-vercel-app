@@ -8,6 +8,8 @@ import { Textarea } from "@/components/ui/textarea";
 import { SITE } from "@/lib/site";
 import { SERVICE_OPTIONS, buildMailtoUrl, buildWhatsAppUrl, contactSchema, formatEnquiry, type ContactInput } from "@/lib/contact";
 import { cn } from "@/lib/utils";
+import { useServerFn } from "@tanstack/react-start";
+import { submitEnquiry } from "@/lib/enquiries.functions";
 import { SectionHeading } from "./SectionHeading";
 import { Reveal } from "./Reveal";
 
@@ -18,6 +20,8 @@ const empty = { name: "", email: "", company: "", service: "", details: "" };
 export function ContactSection({ headingAs = "h2", first = false }: { headingAs?: "h1" | "h2"; first?: boolean }) {
   const [values, setValues] = useState(empty);
   const [errors, setErrors] = useState<FieldErrors>({});
+  const [sending, setSending] = useState(false);
+  const submit = useServerFn(submitEnquiry);
 
   const update = (key: keyof typeof empty) => (value: string) => {
     setValues((v) => ({ ...v, [key]: value }));
@@ -40,14 +44,23 @@ export function ContactSection({ headingAs = "h2", first = false }: { headingAs?
     return result.data;
   };
 
-  const onSubmit = (e: FormEvent) => {
+  const onSubmit = async (e: FormEvent) => {
     e.preventDefault();
     const data = validate();
     if (!data) return;
-    window.location.href = buildMailtoUrl(SITE.email, data);
-    toast.success("Your email app is opening with your enquiry ready to send.", {
-      description: "Prefer chat? Use the WhatsApp button instead.",
-    });
+    setSending(true);
+    try {
+      await submit({ data });
+      setValues(empty);
+      toast.success("Thank you — your enquiry has been sent to Nicole.", { description: "You'll hear back by email soon." });
+    } catch {
+      toast.error("Your enquiry couldn't be sent.", {
+        description: "Please try again, or email me directly.",
+        action: { label: "Email", onClick: () => (window.location.href = buildMailtoUrl(SITE.email, data)) },
+      });
+    } finally {
+      setSending(false);
+    }
   };
 
   const onWhatsApp = () => {
@@ -108,8 +121,8 @@ export function ContactSection({ headingAs = "h2", first = false }: { headingAs?
                 </Field>
               </div>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <Button type="submit" variant="hero" size="xl">
-                  Book a Consultation <ArrowRight />
+                <Button type="submit" variant="hero" size="xl" disabled={sending}>
+                  {sending ? "Sending…" : "Book a Consultation"} <ArrowRight />
                 </Button>
                 <Button type="button" variant="elegant" size="xl" onClick={onWhatsApp}>
                   <MessageCircle /> Send via WhatsApp

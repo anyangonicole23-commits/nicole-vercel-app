@@ -88,7 +88,7 @@ function AboutVisual() {
     <div className="relative mx-auto w-full max-w-[26rem]">
       <div className="absolute -inset-6 -z-10 rounded-full bg-lavender/70 blur-3xl" />
 
-      <div className="relative rounded-t-full rounded-b-[2.9rem] bg-gradient-to-br from-lavender via-gold/70 to-primary/60 p-[6px] shadow-elegant">
+      <div className="relative rounded-t-full rounded-b-[2.9rem] bg-gradient-to-br from-lavender via-gold/35 to-lavender p-[3px] shadow-elegant">
       <div className="relative rounded-t-full rounded-b-[2.6rem] bg-background p-[5px]">
       <div className="relative aspect-[4/5] w-full overflow-hidden rounded-t-full rounded-b-[2.5rem] bg-gradient-royal">
         <img
@@ -100,14 +100,11 @@ function AboutVisual() {
           className="absolute inset-0 size-full object-cover object-[center_30%]"
         />
         <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-plum/70 to-transparent" />
-        <div className="absolute inset-3 rounded-t-full rounded-b-[2.1rem] border-2 border-dashed border-background/70 sm:inset-4" />
+        <div className="absolute inset-3 rounded-t-full rounded-b-[2.1rem] border border-gold/30 sm:inset-4" />
       </div>
       </div>
       </div>
-      <span aria-hidden className="pointer-events-none absolute -top-2 right-10 text-2xl text-gold animate-float">✦</span>
-      <span aria-hidden className="pointer-events-none absolute top-16 -right-3 text-xl text-primary/70">♡</span>
-      <span aria-hidden className="pointer-events-none absolute bottom-24 -left-3 text-lg text-gold">✧</span>
-      <span aria-hidden className="pointer-events-none absolute -bottom-3 right-1/3 text-xl text-primary/60">♥</span>
+      <span aria-hidden className="pointer-events-none absolute -top-2 right-10 text-lg text-gold/70">✦</span>
 
       <div className="absolute -left-4 top-[24%] w-40 rounded-2xl glass p-3.5 shadow-elegant animate-float sm:-left-6">
         <div className="flex items-center gap-3">

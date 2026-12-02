@@ -19,3 +19,6 @@
 - [x] 10 Executive Assistant services
 - [x] "My Work & Practical Demonstrations" — 8 interactive demos
 - [x] About copy refresh, Tools section (practical vs learning), Hire Me buttons
+
+- [ ] AI draft replies beside saved enquiries (private page)
+- [ ] Soften About photo frame: fewer accents, subtler lavender/gold border
